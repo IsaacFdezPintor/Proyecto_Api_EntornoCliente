@@ -1,0 +1,31 @@
+{
+  "sessions": [
+    {
+      "id": 1,
+      "clientName": "Boda de Ana y Carlos",
+      "type": "Boda",
+      "price": 1200,
+      "status": "Confirmada",
+      "date": "2023-10-15",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "clientName": "Catálogo Moda Zara",
+      "type": "Comercial",
+      "price": 850,
+      "status": "Pendiente",
+      "date": "2023-11-02",
+      "userId": 1
+    },
+    {
+      "id": 3,
+      "clientName": "Familia García",
+      "type": "Retrato",
+      "price": 150,
+      "status": "Cancelada",
+      "date": "2023-09-20",
+      "userId": 1
+    }
+  ]
+}

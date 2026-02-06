@@ -1,42 +1,30 @@
 {
+  "sessions": [
+    {
+      "id": 1,
+      "clientName": "Juan Pérez",
+      "date": "2024-05-20",
+      "type": "Boda",
+      "status": "Confirmada",
+      "price": 500,
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "clientName": "María García",
+      "date": "2024-06-15",
+      "type": "Retrato",
+      "status": "Pendiente",
+      "price": 150,
+      "userId": 1
+    }
+  ],
   "users": [
     {
       "id": 1,
-      "email": "usuario@gmail.com",
-      "name": "usuario",
-      "passwordHash": "$2b$10$aePLoLrFe24UyXQe0JClMefC4/k8jyrUsgNBI5OKJaHf2y/bGrtxW"
-    },
-    {
-      "id": 2,
       "email": "admin@gmail.com",
       "name": "admin",
-      "passwordHash": "$2b$10$Cogpy13OblVHxzHz.wIOle5H2.wGs2oEAES5UBJqalF0lMfj1BVRq"
-    }
-  ],
-  "tasks": [
-    {
-      "id": 1,
-      "title": "Aprender React",
-      "completed": false,
-      "userId": 1
-    },
-    {
-      "id": 2,
-      "title": "Aprender TypeScript",
-      "completed": false,
-      "userId": 1
-    },
-    {
-      "id": 3,
-      "title": "Construir una aplicación",
-      "completed": true,
-      "userId": 1
-    },
-    {
-      "id": 4,
-      "title": "Eliminar usuarios inactivos",
-      "completed": false,
-      "userId": 2
+      "password": "admin123"
     }
   ]
 }

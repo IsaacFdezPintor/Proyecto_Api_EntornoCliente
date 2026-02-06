@@ -2,28 +2,41 @@ import { NavLink, Outlet } from "react-router-dom";
 import { useAuth } from "../auth/authContext";
 
 export default function AppLayout() {
-    const {isAuthenticated, user, logout } = useAuth();
-    /* TODO Obtener del contexto los datos y funciones necesarios */ 
+    const { isAuthenticated, user, logout } = useAuth();
+    
     return (
         <div>
             <header className="navbar">
                 <div className="navbar-inner">
-                    <span className="brand">React Tareas</span>
+                    {/* Cambiamos el nombre de la aplicación */}
+                    <span className="brand">📸 Studio Manager</span>
+                    
                     <nav className="navlinks">
-                        { isAuthenticated && user && <NavLink to="/tasks">Tareas</NavLink> }
-                        <NavLink to="/about">About</NavLink>
-                        { isAuthenticated && user && <NavLink to="/profile">Perfil</NavLink> }
-                        { !isAuthenticated && <NavLink to="/login">Login</NavLink> }
-                        { !isAuthenticated && <NavLink to="/register">Register</NavLink> }
-                        { isAuthenticated && user && <>
-                            <div className="nav-username"><span className="username-message">Usuario:</span><span className="username-name">{user.name}</span></div>
-                            <button className="nav-btn logout" onClick={logout}>Logout</button>
-                            </>}
+                        {/* Cambiamos /tasks por /sessions */}
+                        { isAuthenticated && user && <NavLink to="/sessions">Sesiones</NavLink> }
+                        
+                        <NavLink to="/about">Acerca de</NavLink>
+                        
+                        { isAuthenticated && user && <NavLink to="/profile">Mi Perfil</NavLink> }
+                        
+                        { !isAuthenticated && <NavLink to="/login">Entrar</NavLink> }
+                        { !isAuthenticated && <NavLink to="/register">Registro</NavLink> }
+                        
+                        { isAuthenticated && user && (
+                            <>
+                                <div className="nav-username">
+                                    <span className="username-message">Hola, </span>
+                                    <span className="username-name">{user.name}</span>
+                                </div>
+                                <button className="nav-btn logout" onClick={logout}>Cerrar Sesión</button>
+                            </>
+                        )}
                     </nav>
                 </div>
             </header>
 
             <main className="page">
+                {/* Aquí es donde se renderizarán las páginas (Login, SessionsPage, etc.) */}
                 <Outlet />
             </main>
         </div>
